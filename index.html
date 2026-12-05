@@ -21,6 +21,11 @@
   main { flex:1; max-width:720px; margin:0 auto; padding:64px 24px 48px; text-align:center; }
   h2 { font-family:'Cormorant Garamond',serif; font-weight:500; font-size:clamp(28px,5vw,40px); line-height:1.2; margin-bottom:16px; }
   p { color:var(--text-mid); font-size:clamp(16px,2vw,19px); margin-bottom:20px; }
+  .section { margin-top:56px; }
+  .section:first-child { margin-top:0; }
+  .chips { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin-top:8px; }
+  .chip { border:1px solid var(--border); background:#fff; border-radius:999px; padding:8px 18px; font-size:15px; color:var(--navy); }
+  .divider { width:70px; height:1px; background:var(--gold); opacity:0.6; margin:56px auto 0; }
   .book { border:1px solid var(--border); border-radius:10px; background:#fff; padding:36px 28px; margin-top:40px; }
   .book .label { font-size:12px; letter-spacing:0.16em; text-transform:uppercase; color:var(--gold); font-weight:700; margin-bottom:10px; display:block; }
   .book h3 { font-family:'Cormorant Garamond',serif; font-weight:500; font-size:clamp(24px,4vw,32px); line-height:1.2; margin-bottom:10px; }
@@ -41,13 +46,38 @@
   </header>
 
   <main>
-    <h2>Prevention first.</h2>
-    <p>Most of what shapes how a brain ages is within reach: blood pressure, sleep, movement, hearing, connection, and more. Brain Health Neurology is being built around finding those factors early and doing something about them.</p>
+    <div class="section">
+      <h2>Prevention first.</h2>
+      <p>Much of how a brain ages is within reach. We look for the factors that matter most, find them early, and help you do something about them.</p>
+      <div class="chips">
+        <span class="chip">Blood pressure</span>
+        <span class="chip">Blood sugar</span>
+        <span class="chip">Cholesterol</span>
+        <span class="chip">Exercise</span>
+        <span class="chip">Diet</span>
+        <span class="chip">Sleep</span>
+        <span class="chip">Social connection</span>
+        <span class="chip">Chronic conditions</span>
+      </div>
+    </div>
 
-    <div class="book">
-      <span class="label">Free book &middot; January 2027</span>
-      <h3>Your Brain Is Not Destined to Decline</h3>
-      <p>A short book of evidence and art from Michael Lowe, MD and Rebekah Lowe: the six pillars of brain health and one small step for each day.</p>
+    <div class="divider"></div>
+
+    <div class="section">
+      <h2>Treatment when it&rsquo;s needed.</h2>
+      <p>A full outpatient neurology practice for the problems that bring most people to a neurologist.</p>
+      <div class="chips">
+        <span class="chip">Headache and migraine</span>
+        <span class="chip">Memory and thinking changes</span>
+        <span class="chip">Dizziness and balance</span>
+        <span class="chip">Numbness and tingling</span>
+        <span class="chip">Tremor and Parkinson&rsquo;s</span>
+        <span class="chip">Seizures</span>
+        <span class="chip">Sleep problems</span>
+        <span class="chip">Stroke follow-up</span>
+        <span class="chip">Concussion and head injury</span>
+        <span class="chip">Multiple sclerosis</span>
+      </div>
     </div>
 
     <div class="contact">Questions? <a href="mailto:info@brainhealthneurology.com">info@brainhealthneurology.com</a></div>
