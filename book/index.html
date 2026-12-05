@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Book: Your Brain Is Not Destined to Decline</title>
+<meta name="description" content="A free book from Michael Lowe, MD and Rebekah Lowe: the six pillars of brain health, in science and art.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://brainhealthneurology.com/book/">
+<meta property="og:title" content="Free book: Your Brain Is Not Destined to Decline">
+<meta property="og:description" content="The six pillars of brain health, in science and art. From Michael Lowe, MD and Rebekah Lowe.">
+<meta property="og:image" content="https://brainhealthneurology.com/book/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+  :root { --navy:#1a2744; --navy-light:#223060; --gold:#c9a84c; --gold-light:#e8c97a; --cream:#faf8f4; --text-mid:#4a5568; --text-light:#718096; --border:#e2d9c8; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:'Lato',sans-serif; background:var(--cream); color:var(--navy); line-height:1.7; min-height:100vh; display:flex; flex-direction:column; }
+  h1, h2, p, .sub, .note, .teaser, .consent { text-wrap:balance; }
+  .hero { background:linear-gradient(135deg,var(--navy) 0%,var(--navy-light) 60%,#2d4a7a 100%); padding:72px 24px 64px; text-align:center; }
+  .eyebrow { font-size:13px; letter-spacing:0.18em; text-transform:uppercase; color:var(--gold-light); font-weight:700; margin-bottom:18px; }
+  h1 { font-family:'Cormorant Garamond',serif; font-weight:400; color:#fff; font-size:clamp(38px,7vw,64px); line-height:1.1; margin-bottom:14px; }
+  .sub { font-family:'Cormorant Garamond',serif; font-style:italic; font-size:clamp(19px,3vw,24px); color:rgba(255,255,255,0.75); }
+  .authors { margin-top:24px; font-size:14px; letter-spacing:0.1em; text-transform:uppercase; color:rgba(255,255,255,0.55); }
+  main { flex:1; width:100%; max-width:560px; margin:0 auto; padding:48px 24px 40px; text-align:center; }
+  .lede { font-size:clamp(17px,2.2vw,19px); color:var(--text-mid); margin-bottom:32px; }
+  form { background:#fff; border:1px solid var(--border); border-radius:10px; padding:28px 24px; text-align:left; }
+  label { display:block; font-size:14px; font-weight:700; margin-bottom:6px; }
+  label span { font-weight:400; color:var(--text-light); }
+  input { width:100%; font:inherit; font-size:17px; padding:13px 14px; border:1px solid var(--border); border-radius:6px; margin-bottom:18px; background:var(--cream); color:var(--navy); }
+  input:focus { outline:2px solid var(--gold); border-color:var(--gold); }
+  button { width:100%; font:inherit; font-size:16px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; background:var(--gold); color:var(--navy); border:0; border-radius:6px; padding:16px; cursor:pointer; }
+  button:hover { background:var(--gold-light); }
+  button[disabled] { opacity:0.6; cursor:wait; }
+  .consent { font-size:13px; color:var(--text-light); margin-top:14px; text-align:center; }
+  .thanks { display:none; background:#fff; border:1px solid var(--border); border-radius:10px; padding:36px 24px; }
+  .thanks h2 { font-family:'Cormorant Garamond',serif; font-weight:500; font-size:32px; margin-bottom:10px; }
+  .thanks p { color:var(--text-mid); }
+  .error { display:none; color:#a12b2b; font-size:14px; margin-top:12px; text-align:center; }
+  .teaser { margin-top:40px; font-size:13px; letter-spacing:0.12em; text-transform:uppercase; color:var(--gold); font-weight:700; }
+</style>
+</head>
+<body>
+  <header class="hero">
+    <div class="eyebrow">Free book</div>
+    <h1>Your Brain Is Not Destined to&nbsp;Decline</h1>
+    <div class="sub">Six pillars of brain health, in science and&nbsp;art</div>
+    <div class="authors">Michael Lowe, MD &middot; Rebekah&nbsp;Lowe</div>
+  </header>
+
+  <main>
+    <p class="lede">The habits that shape how well your brain ages, with one small step for each day. Free, from a neurologist and an&nbsp;artist.</p>
+
+    <form id="signup" action="https://app.kit.com/forms/10289003/subscriptions" method="post">
+      <label for="email">Email address</label>
+      <input id="email" type="email" name="email_address" required autocomplete="email" placeholder="you@example.com">
+      <label for="zip">ZIP code <span>(optional)</span></label>
+      <input id="zip" type="text" name="fields[zip]" inputmode="numeric" maxlength="10" autocomplete="postal-code" placeholder="37075">
+      <button type="submit">Send me the free book</button>
+      <div class="consent">Get the free book plus occasional brain health tips and Brain Health Neurology news. Unsubscribe&nbsp;anytime.</div>
+      <div class="error" id="err">Something went wrong. Please try&nbsp;again.</div>
+    </form>
+
+    <div class="thanks" id="thanks">
+      <h2>Check your inbox.</h2>
+      <p>Your free book is on its way. Tap the button in the email to download&nbsp;it.</p>
+    </div>
+
+    <div class="teaser">Brain Health Neurology&nbsp;&middot; opening&nbsp;summer&nbsp;2028</div>
+  </main>
+
+<script>
+  const f = document.getElementById('signup');
+  f.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const b = f.querySelector('button'); b.disabled = true;
+    document.getElementById('err').style.display = 'none';
+    try {
+      const r = await fetch(f.action, { method:'POST', body:new FormData(f), headers:{ 'Accept':'application/json' } });
+      if (!r.ok) throw new Error(r.status);
+      f.style.display = 'none';
+      document.getElementById('thanks').style.display = 'block';
+    } catch (err) {
+      // fall back to a normal form post so the signup still goes through
+      try { f.submit(); } catch (_) { document.getElementById('err').style.display = 'block'; b.disabled = false; }
+    }
+  });
+</script>
+</body>
+</html>
